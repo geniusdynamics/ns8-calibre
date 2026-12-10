@@ -18,7 +18,7 @@ reponame="calibre"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/linuxserver/calibre
-APP_VERSION=9.17.0
+APP_VERSION=9.20.0
 # Create a new empty container image
 container=$(buildah from scratch)
 
